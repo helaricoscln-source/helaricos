@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hela Ricos CLN | Con el Sabor de Mamá</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandPink: '#FF477E',
+                        brandBlue: '#3B82F6',
+                        brandCream: '#FFF9F2',
+                        brandDark: '#332233'
+                    },
+                    fontFamily: {
+                        heading: ['Fredoka', 'sans-serif'],
+                        body: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .insta-gradient {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+        }
+        .product-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .product-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px -12px rgba(255, 71, 126, 0.25);
+        }
+        .floating {
+            animation: floating 4s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .btn-bounce:hover {
+            transform: scale(1.1);
+            transition: 0.3s;
+        }
+    </style>
+</head>
+<body class="bg-brandCream font-body text-brandDark">
+
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md px-6 py-3 border-b border-brandPink/10">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <img src="Captura de pantalla 2026-01-26 135657.png" alt="Hela Ricos Logo" class="h-14 w-auto">
+            <div class="flex items-center gap-4">
+                <a href="https://instagram.com/helaricos_cln" target="_blank" class="hidden md:block text-brandPink font-bold">@helaricos_cln</a>
+                <a href="https://wa.me/526671751749" class="bg-brandPink text-white px-6 py-2 rounded-full font-bold hover:bg-brandBlue transition shadow-md">
+                    Pide por WA
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative pt-12 pb-20 px-6 overflow-hidden">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+            <div>
+                <img src="Captura de pantalla 2026-01-26 140116.png" alt="Hela Ricos Banner" class="w-full max-w-lg mb-8 drop-shadow-lg">
+                <h1 class="font-heading text-6xl md:text-8xl font-bold text-brandBlue leading-none mb-6">
+                    ¡Cero <br><span class="text-brandPink italic font-medium">antojos!</span>
+                </h1>
+                <p class="text-xl text-brandDark/70 mb-8 font-light">
+                    Helados caseros hechos con los mejores ingredientes y mucho amor. 100% artesanales, 100% Culichis.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#menu" class="bg-brandBlue text-white px-10 py-5 rounded-2xl font-bold text-xl shadow-lg hover:bg-brandDark transition">Ver Menú</a>
+                    <a href="https://instagram.com/helaricos_cln" target="_blank" class="insta-gradient text-white px-10 py-5 rounded-2xl font-bold text-xl shadow-lg flex items-center gap-3 btn-bounce">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.266.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        Síguenos en IG
+                    </a>
+                </div>
+            </div>
+            <div class="relative flex justify-center">
+                <img src="OREO.jpg" alt="Oreo Especial" class="w-full max-w-sm floating rounded-[3rem] shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="py-20 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="font-heading text-4xl md:text-6xl font-bold text-brandDark">Nuestros HelaRicos ✨</h2>
+            <p class="text-brandPink font-bold text-xl mt-2 uppercase tracking-widest">¿Cuál vas a elegir hoy?</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-20">
+            <div class="product-card bg-white p-4 rounded-[2.5rem] border border-brandPink/5">
+                <div class="aspect-[3/4] rounded-[2rem] overflow-hidden mb-6">
+                    <img src="PIÑA COCO.jpg" class="w-full h-full object-cover" alt="Piña Coco">
+                </div>
+                <div class="text-center px-2 pb-2">
+                    <h3 class="font-heading text-2xl font-bold text-brandBlue">Piña Coco</h3>
+                    <a href="https://wa.me/526671751749" class="block mt-4 bg-brandPink/10 text-brandPink font-bold py-3 rounded-2xl hover:bg-brandPink hover:text-white transition">Pedir ahora 🥥</a>
+                </div>
+            </div>
+
+            <div class="product-card bg-white p-4 rounded-[2.5rem] border border-brandPink/5">
+                <div class="aspect-[3/4] rounded-[2rem] overflow-hidden mb-6">
+                    <img src="OREO.jpg" class="w-full h-full object-cover" alt="Oreo">
+                </div>
+                <div class="text-center px-2 pb-2">
+                    <h3 class="font-heading text-2xl font-bold text-brandBlue">Oreo</h3>
+                    <a href="https://wa.me/526671751749" class="block mt-4 bg-brandPink/10 text-brandPink font-bold py-3 rounded-2xl hover:bg-brandPink hover:text-white transition">Pedir ahora 🍪</a>
+                </div>
+            </div>
+
+            <div class="product-card bg-white p-4 rounded-[2.5rem] border border-brandPink/5">
+                <div class="aspect-[3/4] rounded-[2rem] overflow-hidden mb-6">
+                    <img src="MANGONEADA FINAL.jpg" class="w-full h-full object-cover" alt="Mangoneada">
+                </div>
+                <div class="text-center px-2 pb-2">
+                    <h3 class="font-heading text-2xl font-bold text-brandBlue">Mangoneada</h3>
+                    <a href="https://wa.me/526671751749" class="block mt-4 bg-brandPink/10 text-brandPink font-bold py-3 rounded-2xl hover:bg-brandPink hover:text-white transition">Pedir ahora 🔥</a>
+                </div>
+            </div>
+
+            <div class="product-card bg-white p-4 rounded-[2.5rem] border border-brandPink/5">
+                <div class="aspect-[3/4] rounded-[2rem] overflow-hidden mb-6">
+                    <img src="cajeta final.jpg" class="w-full h-full object-cover" alt="Cajeta">
+                </div>
+                <div class="text-center px-2 pb-2">
+                    <h3 class="font-heading text-2xl font-bold text-brandBlue">Cajeta</h3>
+                    <a href="https://wa.me/526671751749" class="block mt-4 bg-brandPink/10 text-brandPink font-bold py-3 rounded-2xl hover:bg-brandPink hover:text-white transition">Pedir ahora 🍯</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-white py-20 px-6 border-y border-gray-100">
+        <div class="max-w-7xl mx-auto text-center">
+            <div class="insta-gradient w-24 h-24 rounded-full mx-auto p-1 mb-6 flex items-center justify-center shadow-xl">
+                <div class="bg-white rounded-full w-full h-full flex items-center justify-center p-2 overflow-hidden">
+                    <img src="Captura de pantalla 2026-01-26 135657.png" class="w-full">
+                </div>
+            </div>
+            <h2 class="font-heading text-4xl font-bold mb-4">Únete a la familia @helaricos_cln</h2>
+            <p class="text-gray-500 mb-10 text-lg">Taguénos en sus stories para aparecer aquí ✨</p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-10">
+                <div class="aspect-square bg-gray-200 rounded-2xl overflow-hidden shadow-sm">
+                    <img src="PIÑA COCO.jpg" class="w-full h-full object-cover opacity-80 hover:opacity-100 transition">
+                </div>
+                <div class="aspect-square bg-gray-200 rounded-2xl overflow-hidden shadow-sm">
+                    <img src="OREO.jpg" class="w-full h-full object-cover opacity-80 hover:opacity-100 transition">
+                </div>
+                <div class="aspect-square bg-gray-200 rounded-2xl overflow-hidden shadow-sm">
+                    <img src="MANGONEADA FINAL.jpg" class="w-full h-full object-cover opacity-80 hover:opacity-100 transition">
+                </div>
+                <div class="aspect-square bg-gray-200 rounded-2xl overflow-hidden shadow-sm">
+                    <img src="cajeta final.jpg" class="w-full h-full object-cover opacity-80 hover:opacity-100 transition">
+                </div>
+            </div>
+
+            <a href="https://instagram.com/helaricos_cln" target="_blank" class="inline-block insta-gradient text-white px-12 py-6 rounded-full font-bold text-2xl shadow-2xl hover:shadow-brandPink/40 transition btn-bounce">
+                Ver todo en Instagram 📸
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-brandDark text-brandCream py-16 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+            <div class="text-center md:text-left">
+                <img src="Captura de pantalla 2026-01-26 135657.png" class="h-20 mb-4 mx-auto md:ml-0 brightness-200">
+                <p class="text-2xl font-heading font-bold text-brandPink">Hela Ricos CLN</p>
+                <p class="opacity-60">Con el sabor de Mamá</p>
+            </div>
+            <div class="text-center md:text-right">
+                <p class="font-bold text-white uppercase tracking-widest mb-4">¿Hambre?</p>
+                <p class="text-3xl font-bold mb-2">📲 667 175 1749</p>
+                <div class="mt-8 flex justify-center md:justify-end gap-10">
+                    <a href="https://instagram.com/helaricos_cln" class="text-3xl hover:text-brandPink transition">📸 IG</a>
+                    <a href="https://wa.me/526671751749" class="text-3xl hover:text-brandPink transition">💬 WA</a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-12 text-white/10 text-xs">
+            &copy; 2026 HELA RICOS CLN. Todos los derechos reservados.
+        </div>
+    </footer>
+
+</body>
+</html>
